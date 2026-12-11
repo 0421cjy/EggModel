@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T10:08:34Z",
-  "as_of": "2026-10",
+  "updated_at": "2026-12-11T11:22:18Z",
+  "as_of": "2026-11",
   "phase": "A3",
-  "angle": 359.0,
+  "angle": 340.4,
   "inputs": {
     "level": 0.725,
-    "direction": -0.207,
-    "cpi_trend": 0.646,
-    "x": 0.008,
+    "direction": 0.0,
+    "cpi_trend": 0.379,
+    "x": 0.16,
     "y": 0.451
   },
   "indicators": {
@@ -16,24 +16,19 @@
       "date": "2026-11"
     },
     "dgs10": {
-      "value": 5.01,
-      "date": "2026-12-08"
+      "value": 4.92,
+      "date": "2026-12-09"
     },
     "cpi_yoy": {
-      "value": 3.95,
-      "date": "2026-10"
+      "value": 3.73,
+      "date": "2026-11"
     },
     "core_cpi_yoy": {
-      "value": 2.77,
-      "date": "2026-10"
+      "value": 2.93,
+      "date": "2026-11"
     }
   },
   "trail": [
-    {
-      "month": "2024-11",
-      "angle": 36.3,
-      "phase": "B1"
-    },
     {
       "month": "2024-12",
       "angle": 37.1,
@@ -147,6 +142,11 @@
     {
       "month": "2026-10",
       "angle": 359.0,
+      "phase": "A3"
+    },
+    {
+      "month": "2026-11",
+      "angle": 340.4,
       "phase": "A3"
     }
   ],
